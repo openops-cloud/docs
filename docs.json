@@ -165,6 +165,14 @@
   {
     "source": "cloud-access/multi-cloud",
     "destination": "cloud-access/supported-cloud-providers"
+  },
+  {
+    "source": "paid/slack-bot",
+    "destination": "paid/slack-app"
+  },
+  {
+    "source": "ai-assistance/workflow-management/building-workflows",
+    "destination": "workflow-management/building-workflows"
   }
 ]
 }
